@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "EcoLoop Agent",
+    "slug": "ecoloop-agent",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "ecoloop-agent",
+    "userInterfaceStyle": "light",
+    "splash": { "image": "./assets/images/splash-icon.png", "backgroundColor": "#1A4A8A" },
+    "ios": { "supportsTablet": false, "bundleIdentifier": "app.ecovision.ecoloop.agent" },
+    "android": { "package": "app.ecovision.ecoloop.agent", "permissions": ["CAMERA","VIBRATE","ACCESS_FINE_LOCATION"] },
+    "plugins": ["expo-router","expo-font",["expo-camera",{"cameraPermission":"EcoLoop Agent utilise la caméra pour scanner les QR codes."}]],
+    "experiments": { "typedRoutes": true }
+  }
+}

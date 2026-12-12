@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "EcoLoop",
+    "slug": "ecoloop-user",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "ecoloop",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B6B3A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.ecovision.ecoloop.user"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#1B6B3A"
+      },
+      "package": "app.ecovision.ecoloop.user",
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION"]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      ["expo-camera", { "cameraPermission": "EcoLoop utilise la caméra pour analyser vos déchets." }],
+      ["expo-location", { "locationWhenInUsePermission": "EcoLoop utilise la localisation pour trouver les points de collecte proches." }]
+    ],
+    "experiments": { "typedRoutes": true }
+  }
+}
